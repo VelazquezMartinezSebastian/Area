@@ -11,7 +11,7 @@ public class area {
 
         double area = PI * radio * radio;
 
-        System.out.print("El area del circulo es"+ area);
+        System.out.print("El area del circulo es" +area);
 
     }
     
